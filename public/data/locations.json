@@ -1,0 +1,7 @@
+[
+  { "id": "C01", "logementId": "L02", "nomLocataire": "Abdelkerim Issa", "telephone": "+235 60 00 02 01", "dateDebut": "2026-09-01", "dateFin": "2027-08-31", "loyerMensuel": 150000 },
+  { "id": "C02", "logementId": "L03", "nomLocataire": "Ruth Neloum", "telephone": "+235 60 00 02 02", "dateDebut": "2026-06-01", "dateFin": "2026-12-31", "loyerMensuel": 350000 },
+  { "id": "C03", "logementId": "L06", "nomLocataire": "Youssouf Ali", "telephone": "+235 60 00 02 03", "dateDebut": "2026-01-01", "dateFin": "2026-12-15", "loyerMensuel": 400000 },
+  { "id": "C04", "logementId": "L08", "nomLocataire": "Esther Djasra", "telephone": "+235 60 00 02 04", "dateDebut": "2027-01-01", "dateFin": "2027-06-30", "loyerMensuel": 35000 },
+  { "id": "C05", "logementId": "L10", "nomLocataire": "Brahim Haroun", "telephone": "+235 60 00 02 05", "dateDebut": "2025-10-01", "dateFin": "2026-09-30", "loyerMensuel": 250000 }
+]

@@ -1,0 +1,37 @@
+<mxfile>
+  <diagram name="Sequence location">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="840" pageHeight="640">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="g" value="Gestionnaire" style="rounded=0;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="40" y="30" width="120" height="50" as="geometry"/></mxCell>
+        <mxCell id="f" value="Formulaire de location" style="rounded=0;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="235" y="30" width="150" height="50" as="geometry"/></mxCell>
+        <mxCell id="c" value="Validation" style="rounded=0;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="445" y="30" width="150" height="50" as="geometry"/></mxCell>
+        <mxCell id="s" value="Sauvegarde locale" style="rounded=0;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="655" y="30" width="150" height="50" as="geometry"/></mxCell>
+
+        <mxCell id="lg" style="endArrow=none;dashed=1;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="100" y="80" as="sourcePoint"/><mxPoint x="100" y="610" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="lf" style="endArrow=none;dashed=1;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="310" y="80" as="sourcePoint"/><mxPoint x="310" y="610" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="lc" style="endArrow=none;dashed=1;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="520" y="80" as="sourcePoint"/><mxPoint x="520" y="610" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="ls" style="endArrow=none;dashed=1;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="730" y="80" as="sourcePoint"/><mxPoint x="730" y="610" as="targetPoint"/></mxGeometry></mxCell>
+
+        <mxCell id="alt" value="alt" style="shape=umlFrame;width=50;height=25;" vertex="1" parent="1"><mxGeometry x="30" y="305" width="790" height="285" as="geometry"/></mxCell>
+        <mxCell id="sep" style="endArrow=none;dashed=1;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="30" y="460" as="sourcePoint"/><mxPoint x="820" y="460" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="t1" value="[données valides et période libre]" style="text;" vertex="1" parent="1"><mxGeometry x="110" y="307" width="190" height="20" as="geometry"/></mxCell>
+        <mxCell id="t2" value="[sinon]" style="text;" vertex="1" parent="1"><mxGeometry x="40" y="465" width="50" height="20" as="geometry"/></mxCell>
+
+        <mxCell id="m1" value="1. Saisir la location" style="endArrow=block;verticalAlign=bottom;labelBackgroundColor=none;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="100" y="130" as="sourcePoint"/><mxPoint x="310" y="130" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="m2" value="2. Vérifier la saisie" style="endArrow=block;verticalAlign=bottom;labelBackgroundColor=none;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="310" y="180" as="sourcePoint"/><mxPoint x="520" y="180" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="m3" value="3. Lire les locations" style="endArrow=block;verticalAlign=bottom;labelBackgroundColor=none;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="520" y="230" as="sourcePoint"/><mxPoint x="730" y="230" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="m4" value="4. Périodes occupées" style="endArrow=open;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="730" y="280" as="sourcePoint"/><mxPoint x="520" y="280" as="targetPoint"/></mxGeometry></mxCell>
+
+        <mxCell id="a5" value="5a. Demande acceptée" style="endArrow=open;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="520" y="355" as="sourcePoint"/><mxPoint x="310" y="355" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="a6" value="6a. Enregistrer la location" style="endArrow=block;verticalAlign=bottom;labelBackgroundColor=none;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="310" y="395" as="sourcePoint"/><mxPoint x="730" y="395" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="a7" value="7a. Confirmation" style="endArrow=open;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="310" y="435" as="sourcePoint"/><mxPoint x="100" y="435" as="targetPoint"/></mxGeometry></mxCell>
+
+        <mxCell id="b5" value="5b. Motif du refus" style="endArrow=open;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="520" y="520" as="sourcePoint"/><mxPoint x="310" y="520" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="b6" value="6b. Message d'erreur" style="endArrow=open;dashed=1;verticalAlign=bottom;labelBackgroundColor=none;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="310" y="565" as="sourcePoint"/><mxPoint x="100" y="565" as="targetPoint"/></mxGeometry></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

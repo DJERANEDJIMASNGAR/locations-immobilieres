@@ -1,0 +1,33 @@
+<mxfile>
+  <diagram name="Modele de donnees">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="900" pageHeight="650">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="p" value="Proprietaire" style="swimlane;startSize=30;" vertex="1" parent="1"><mxGeometry x="40" y="60" width="200" height="130" as="geometry"/></mxCell>
+        <mxCell id="pt" value="id&#xa;nom&#xa;telephone&#xa;email" style="text;align=left;verticalAlign=top;spacingLeft=8;" vertex="1" parent="p"><mxGeometry y="35" width="200" height="90" as="geometry"/></mxCell>
+
+        <mxCell id="l" value="Logement" style="swimlane;startSize=30;" vertex="1" parent="1"><mxGeometry x="400" y="40" width="220" height="210" as="geometry"/></mxCell>
+        <mxCell id="lt" value="id&#xa;titre&#xa;type&#xa;quartier&#xa;adresse&#xa;loyer&#xa;nbChambres&#xa;description&#xa;photos&#xa;proprietaireId" style="text;align=left;verticalAlign=top;spacingLeft=8;" vertex="1" parent="l"><mxGeometry y="35" width="220" height="170" as="geometry"/></mxCell>
+
+        <mxCell id="v" value="Visite" style="swimlane;startSize=30;" vertex="1" parent="1"><mxGeometry x="180" y="390" width="210" height="160" as="geometry"/></mxCell>
+        <mxCell id="vt" value="id&#xa;logementId&#xa;nomVisiteur&#xa;telephone&#xa;date&#xa;heure&#xa;statut" style="text;align=left;verticalAlign=top;spacingLeft=8;" vertex="1" parent="v"><mxGeometry y="35" width="210" height="120" as="geometry"/></mxCell>
+
+        <mxCell id="c" value="Location" style="swimlane;startSize=30;" vertex="1" parent="1"><mxGeometry x="620" y="390" width="220" height="160" as="geometry"/></mxCell>
+        <mxCell id="ct" value="id&#xa;logementId&#xa;nomLocataire&#xa;telephone&#xa;dateDebut&#xa;dateFin&#xa;loyerMensuel" style="text;align=left;verticalAlign=top;spacingLeft=8;" vertex="1" parent="c"><mxGeometry y="35" width="220" height="120" as="geometry"/></mxCell>
+
+        <mxCell id="r1" value="possède" style="endArrow=none;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.405;" edge="1" parent="1" source="p" target="l"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="r2" value="reçoit" style="endArrow=none;html=1;edgeStyle=elbowEdgeStyle;elbow=vertical;exitX=0.25;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="l" target="v"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="r3" value="fait l'objet de" style="endArrow=none;html=1;edgeStyle=elbowEdgeStyle;elbow=vertical;exitX=0.75;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="l" target="c"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="m1" value="1" style="text;" vertex="1" parent="1"><mxGeometry x="250" y="100" width="30" height="20" as="geometry"/></mxCell>
+        <mxCell id="m2" value="0..*" style="text;" vertex="1" parent="1"><mxGeometry x="360" y="100" width="35" height="20" as="geometry"/></mxCell>
+        <mxCell id="m3" value="1" style="text;" vertex="1" parent="1"><mxGeometry x="462" y="255" width="30" height="20" as="geometry"/></mxCell>
+        <mxCell id="m4" value="0..*" style="text;" vertex="1" parent="1"><mxGeometry x="292" y="365" width="35" height="20" as="geometry"/></mxCell>
+        <mxCell id="m5" value="1" style="text;" vertex="1" parent="1"><mxGeometry x="572" y="255" width="30" height="20" as="geometry"/></mxCell>
+        <mxCell id="m6" value="0..*" style="text;" vertex="1" parent="1"><mxGeometry x="737" y="365" width="35" height="20" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
