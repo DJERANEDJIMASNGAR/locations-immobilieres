@@ -1,15 +1,25 @@
-import { useDonnees } from "./context/DonneesContext";
+import { BrowserRouter, Routes, Route } from "react-router";
+import MiseEnPage from "./components/MiseEnPage";
+import Accueil from "./pages/Accueil";
+import Annonces from "./pages/Annonces";
+import DetailAnnonce from "./pages/DetailAnnonce";
+import Gestion from "./pages/Gestion";
+import TableauDeBord from "./pages/TableauDeBord";
+import Introuvable from "./pages/Introuvable";
 
 export default function App() {
-  const { proprietaires, logements, visites, locations } = useDonnees();
-
   return (
-    <main>
-      <h1>Locations immobilières</h1>
-      <p>Propriétaires : {proprietaires.length}</p>
-      <p>Logements : {logements.length}</p>
-      <p>Visites : {visites.length}</p>
-      <p>Locations : {locations.length}</p>
-    </main>
+    <BrowserRouter>
+      <Routes>
+        <Route element={<MiseEnPage />}>
+          <Route path="/" element={<Accueil />} />
+          <Route path="/annonces" element={<Annonces />} />
+          <Route path="/annonces/:id" element={<DetailAnnonce />} />
+          <Route path="/gestion" element={<Gestion />} />
+          <Route path="/tableau-de-bord" element={<TableauDeBord />} />
+          <Route path="*" element={<Introuvable />} />
+        </Route>
+      </Routes>
+    </BrowserRouter>
   );
 }
