@@ -274,3 +274,247 @@ a {
     height: 240px;
   }
 }
+/* Formulaires */
+.champ {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.champ label {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.champ input,
+.champ select,
+.champ textarea {
+  padding: 0.5rem 0.6rem;
+  border: 1px solid var(--bordure);
+  border-radius: 6px;
+  font: inherit;
+  background: var(--blanc);
+}
+
+.champ-erreur input,
+.champ-erreur select,
+.champ-erreur textarea {
+  border-color: var(--rouge);
+}
+
+.message-erreur {
+  color: var(--rouge);
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+/* Fenêtre de confirmation */
+.fond-dialogue {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  z-index: 100;
+}
+
+.dialogue {
+  background: var(--blanc);
+  border-radius: 10px;
+  padding: 1.5rem;
+  max-width: 440px;
+  width: 100%;
+}
+
+.dialogue h2 {
+  margin-top: 0;
+  color: var(--bleu-fonce);
+}
+
+.dialogue-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.bouton-danger {
+  background: var(--rouge);
+}
+
+.bouton-danger:hover {
+  background: #7f1d1d;
+}
+
+/* Messages */
+.notification {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.notification button {
+  background: none;
+  border: none;
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+  color: inherit;
+}
+
+.notification-succes {
+  background: #dcfce7;
+  color: #14532d;
+}
+
+.notification-erreur {
+  background: #fee2e2;
+  color: #7f1d1d;
+}
+/* Onglets de gestion */
+.onglets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  border-bottom: 2px solid var(--bordure);
+  margin-bottom: 1.25rem;
+}
+
+.onglets a {
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  color: var(--gris-texte);
+  font-weight: 600;
+  border-radius: 6px 6px 0 0;
+}
+
+.onglets a:hover {
+  background: var(--blanc);
+}
+
+.onglets a.active {
+  color: var(--bleu);
+  background: var(--blanc);
+  border-bottom: 3px solid var(--bleu);
+  margin-bottom: -2px;
+}
+/* Pages de gestion */
+.carte-formulaire {
+  background: var(--blanc);
+  border: 1px solid var(--bordure);
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.carte-formulaire h3 {
+  margin-top: 0;
+  color: var(--bleu-fonce);
+}
+
+.formulaire-grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.formulaire-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.formulaire-actions .bouton {
+  margin-top: 0;
+}
+
+.tableau-conteneur {
+  overflow-x: auto;
+  background: var(--blanc);
+  border: 1px solid var(--bordure);
+  border-radius: 10px;
+}
+
+.tableau {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+}
+
+.tableau th,
+.tableau td {
+  text-align: left;
+  padding: 0.65rem 0.9rem;
+  border-bottom: 1px solid var(--bordure);
+}
+
+.tableau th {
+  background: #f9fafb;
+  font-size: 0.85rem;
+}
+
+.tableau tr:last-child td {
+  border-bottom: none;
+}
+
+.actions-ligne {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.bouton-petit {
+  margin-top: 0;
+  padding: 0.3rem 0.7rem;
+  font-size: 0.85rem;
+}
+/* Formulaire des logements */
+.champ-pleine {
+  margin-top: 1rem;
+}
+
+.groupe-photos {
+  margin: 1rem 0 0;
+  padding: 0.5rem 0.75rem 0.75rem;
+  border: 1px solid var(--bordure);
+  border-radius: 6px;
+}
+
+.groupe-photos legend {
+  padding: 0 0.3rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.groupe-photos.champ-erreur {
+  border-color: var(--rouge);
+}
+
+.photos-choix {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.photo-choix {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.photo-choix img {
+  width: 80px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 6px;
+}
