@@ -554,3 +554,129 @@ a {
   align-items: center;
   gap: 0.4rem;
 }
+/* Tableau de bord */
+.grille-indicateurs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin: 1.25rem 0 2rem;
+}
+
+.indicateur {
+  background: var(--blanc);
+  border: 1px solid var(--bordure);
+  border-left: 5px solid var(--bleu);
+  border-radius: 10px;
+  padding: 0.9rem 1.1rem;
+}
+
+.indicateur-vert {
+  border-left-color: var(--vert);
+}
+
+.indicateur-orange {
+  border-left-color: #ea580c;
+}
+
+.indicateur-titre {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.indicateur-valeur {
+  margin: 0.25rem 0;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--bleu-fonce);
+}
+
+.indicateur-detail {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+.repartition {
+  list-style: none;
+  margin: 0 0 2rem;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  background: var(--blanc);
+  border: 1px solid var(--bordure);
+  border-radius: 10px;
+}
+
+.repartition li {
+  display: grid;
+  grid-template-columns: 110px 1fr 30px;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.barre {
+  height: 12px;
+  background: #e5e7eb;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.barre-remplie {
+  height: 100%;
+  background: var(--bleu);
+}
+
+.repartition-nombre {
+  font-weight: 700;
+  text-align: right;
+}
+
+.zone-reinitialisation {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--bordure);
+  font-size: 0.9rem;
+}
+/* Petits écrans (téléphones) */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  .entete {
+    padding: 0.75rem 1rem;
+  }
+
+  .entete nav {
+    width: 100%;
+  }
+
+  .entete nav a {
+    padding: 0.4rem 0.6rem;
+  }
+
+  .contenu {
+    padding: 1rem;
+  }
+
+  .filtres label,
+  .filtres select,
+  .filtres input,
+  .filtres .bouton {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .repartition li {
+    grid-template-columns: 90px 1fr 24px;
+  }
+
+  .dialogue-actions {
+    flex-direction: column-reverse;
+  }
+
+  .dialogue-actions .bouton {
+    width: 100%;
+  }
+}
