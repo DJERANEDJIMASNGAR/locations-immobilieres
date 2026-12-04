@@ -518,3 +518,39 @@ a {
   object-fit: cover;
   border-radius: 6px;
 }
+/* Statuts */
+.badge {
+  display: inline-block;
+  padding: 0.1rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.badge-bleu {
+  background: #dbeafe;
+  color: #1e3a8a;
+}
+
+.badge-vert {
+  background: #dcfce7;
+  color: #14532d;
+}
+
+.badge-gris {
+  background: #e5e7eb;
+  color: #374151;
+}
+/* Disponibilité */
+.badge-orange {
+  background: #ffedd5;
+  color: #9a3412;
+}
+
+.rangee-etiquettes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}

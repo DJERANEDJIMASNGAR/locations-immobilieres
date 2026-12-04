@@ -1,6 +1,7 @@
 import { Link, useParams } from "react-router";
 import { useDonnees } from "../context/DonneesContext";
 import GaleriePhotos from "../components/GaleriePhotos";
+import BadgeDisponibilite from "../components/BadgeDisponibilite";
 import { formaterLoyer } from "../components/CarteLogement";
 
 export default function DetailAnnonce() {
@@ -32,7 +33,10 @@ export default function DetailAnnonce() {
         <GaleriePhotos photos={logement.photos} titre={logement.titre} />
 
         <aside className="detail-infos">
-          <span className="etiquette">{logement.type}</span>
+          <div className="rangee-etiquettes">
+            <span className="etiquette">{logement.type}</span>
+            <BadgeDisponibilite logementId={logement.id} />
+          </div>
           <p className="carte-loyer">{formaterLoyer(logement.loyer)}</p>
 
           <ul className="liste-infos">

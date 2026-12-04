@@ -1,4 +1,5 @@
 import { Link } from "react-router";
+import BadgeDisponibilite from "./BadgeDisponibilite";
 
 export function formaterLoyer(loyer) {
   return `${loyer.toLocaleString("fr-FR")} FCFA / mois`;
@@ -14,7 +15,10 @@ export default function CarteLogement({ logement }) {
         loading="lazy"
       />
       <div className="carte-corps">
-        <span className="etiquette">{logement.type}</span>
+        <div className="rangee-etiquettes">
+          <span className="etiquette">{logement.type}</span>
+          <BadgeDisponibilite logementId={logement.id} />
+        </div>
         <h2 className="carte-titre">{logement.titre}</h2>
         <p className="carte-quartier">📍 {logement.quartier}</p>
         <p className="carte-details">
