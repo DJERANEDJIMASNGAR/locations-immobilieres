@@ -2,7 +2,7 @@ import { Link, useParams } from "react-router";
 import { useDonnees } from "../context/DonneesContext";
 import GaleriePhotos from "../components/GaleriePhotos";
 import BadgeDisponibilite from "../components/BadgeDisponibilite";
-import { formaterLoyer } from "../components/CarteLogement";
+
 
 export default function DetailAnnonce() {
   const { id } = useParams();

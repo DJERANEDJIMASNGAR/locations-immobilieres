@@ -1,9 +1,6 @@
 import { Link } from "react-router";
 import BadgeDisponibilite from "./BadgeDisponibilite";
-
-export function formaterLoyer(loyer) {
-  return `${loyer.toLocaleString("fr-FR")} FCFA / mois`;
-}
+import { formaterLoyer } from "../utils/format";
 
 export default function CarteLogement({ logement }) {
   return (

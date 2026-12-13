@@ -3,7 +3,7 @@ import { useDonnees } from "../context/DonneesContext";
 import ChampFormulaire from "../components/ChampFormulaire";
 import DialogueConfirmation from "../components/DialogueConfirmation";
 import Notification from "../components/Notification";
-import { formaterLoyer } from "../components/CarteLogement";
+import { formaterLoyer } from "../utils/format";
 import { validerLogement, estValide } from "../utils/validation";
 
 const TYPES = ["Chambre", "Studio", "Appartement", "Villa"];

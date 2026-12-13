@@ -1,16 +1,102 @@
-# React + Vite
+# Locations immobilières
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Application web de gestion de locations immobilières, réalisée avec **React** et **Vite**. Elle permet de publier des annonces, de planifier des visites, d'enregistrer des locations et de suivre l'occupation du parc de logements, sans recharger la page.
 
-Currently, two official plugins are available:
+Projet 13 : Web Client Riche, ENASTIC.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Auteur :** Djerane Djimasngar
 
-## React Compiler
+## Aperçu
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+![Page des annonces](docs/captures/30-annonces.png)
 
-## Expanding the Oxlint configuration
+![Refus d'une location sur une période déjà occupée](	docs/captures/51-location-refusee.png)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+![Tableau de bord](docs/captures/56-tableau-de-bord.png)
+
+![Affichage mobile](docs/captures/58-mobile-annonces.png)
+
+## Fonctionnalités
+
+- **Annonces** avec photos, loyer et disponibilité calculée automatiquement
+- **Filtres** par quartier, type et prix, avec message en cas de recherche sans résultat
+- **Page de détail** avec galerie de photos
+- **Gestion** des propriétaires, des logements, des visites et des locations (ajout, modification, suppression avec confirmation)
+- **Validation** des formulaires avec messages d'erreur
+- **Refus d'une location** sur une période déjà occupée
+- **Tableau de bord** : indicateurs calculés avec `filter` et `reduce`, échéances des locations
+- **Sauvegarde locale** des modifications dans le navigateur
+- **Gestion des erreurs réseau** avec bouton « Réessayer »
+- **Affichage adapté au mobile**
+
+## Technologies
+
+- React et Vite
+- React Router
+- Fetch pour le chargement des données JSON
+- localStorage pour la sauvegarde locale
+- Oxlint pour la qualité du code
+
+## Installation
+
+Prérequis : Node.js (version LTS).
+
+```bash
+git clone https://github.com/DJERANEDJIMASNGAR/locations-immobilieres.git
+cd locations-immobilieres
+npm install
+npm run dev
+```
+
+L'application est alors disponible à l'adresse indiquée dans le terminal (par défaut `http://localhost:5173`).
+
+## Scripts
+
+| Commande | Rôle |
+|---|---|
+| `npm run dev` | Lance l'application en mode développement |
+| `npm run build` | Prépare la version de production |
+| `npm run lint` | Vérifie la qualité du code |
+
+## Structure du projet
+
+```text
+locations-immobilieres/
+├── public/
+│   ├── data/        Données JSON (propriétaires, logements, visites, locations)
+│   └── images/      Photos des logements
+├── src/
+│   ├── components/  Composants réutilisables
+│   ├── pages/       Pages de l'application
+│   ├── services/    Chargement (Fetch) et sauvegarde locale
+│   ├── context/     Données partagées entre les pages
+│   └── utils/       Validation, dates, indicateurs, formatage
+└── docs/            Conception, diagrammes, captures et plan de tests
+```
+
+## Règles métier
+
+1. Chaque enregistrement possède un identifiant unique.
+2. Chaque logement appartient à un propriétaire.
+3. Chaque visite et chaque location concernent un logement.
+4. Le loyer doit être supérieur à zéro.
+5. La date de fin d'une location doit suivre sa date de début.
+6. Une location est refusée si le logement est déjà occupé sur la période.
+7. Un propriétaire qui possède des logements ne peut pas être supprimé.
+8. Un logement lié à des visites ou à des locations ne peut pas être supprimé.
+9. Toute suppression demande une confirmation.
+10. La disponibilité d'un logement est calculée à partir de ses locations.
+
+## Conception et tests
+
+- Règles métier et utilisateurs : [docs/conception.md](docs/conception.md)
+- Plan de tests : [docs/tests.md](docs/tests.md)
+- Diagrammes (cas d'utilisation, classes, navigation, séquence) et maquettes : dossier [docs](docs)
+
+## Données et crédits
+
+Les noms, numéros de téléphone et adresses sont fictifs. Les photos proviennent d'[Unsplash](https://unsplash.com) : à compléter avec le nom de chaque photographe.
+
+## Démonstration en ligne
+
+Lien à ajouter après la mise en ligne.

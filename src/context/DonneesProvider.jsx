@@ -71,14 +71,23 @@ export default function DonneesProvider({ children }) {
 
   if (erreur) {
     return (
-      <div role="alert">
+      <div className="ecran-etat ecran-erreur" role="alert">
+        <h1>Chargement impossible</h1>
         <p>{erreur}</p>
-        <button onClick={reessayer}>Réessayer</button>
+        <button type="button" className="bouton" onClick={reessayer}>
+          Réessayer
+        </button>
       </div>
     );
   }
 
-  if (!donnees) return <p>Chargement des données...</p>;
+  if (!donnees) {
+    return (
+      <div className="ecran-etat" role="status">
+        <p>Chargement des données...</p>
+      </div>
+    );
+  }
 
   const valeur = { ...donnees, ajouter, modifier, supprimer, reinitialiser };
 

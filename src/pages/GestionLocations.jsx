@@ -4,7 +4,7 @@ import ChampFormulaire from "../components/ChampFormulaire";
 import DialogueConfirmation from "../components/DialogueConfirmation";
 import Notification from "../components/Notification";
 import BadgeStatut from "../components/BadgeStatut";
-import { formaterLoyer } from "../components/CarteLogement";
+import { formaterLoyer } from "../utils/format";
 import { validerLocation, estValide } from "../utils/validation";
 import { formaterDate, statutLocation } from "../utils/dates";
 
